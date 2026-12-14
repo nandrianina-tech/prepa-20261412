@@ -17,13 +17,13 @@
 |---|---|
 | Étudiant 1 : nom, prénom | Herimanantsoa Nandrianina Ranto |
 | Étudiant 1 : numéro étudiant | 4893|
-| Étudiant 1 : user Git | |
-| Étudiant 2 : nom, prénom | |
-| Étudiant 2 : numéro étudiant | |
-| Étudiant 2 : user Git | |
-| SGBD choisi (MySQL ou PostgreSQL) | |
-| Lien du dépôt Git | |
-| Date de dernière mise à jour | |
+| Étudiant 1 : user Git | nandrianina-tech|
+| Étudiant 2 : nom, prénom | Raparimanana Herilanja Marino |
+| Étudiant 2 : numéro étudiant | 4916 |
+| Étudiant 2 : user Git | herilanjamarino-sc|
+| SGBD choisi (MySQL ou PostgreSQL) | MYSQL|
+| Lien du dépôt Git | https://github.com/nandrianina-tech/Examen|
+| Date de dernière mise à jour | 14/12/26|
 
 ## Avancement global
 
@@ -45,7 +45,7 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Dépôt Git créé et partagé avec l'enseignant | | À faire | |
+| [x] | Dépôt Git créé et partagé avec l'enseignant | Ranto | fait | Bloquage sur le push et commit |
 | [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | À faire | |
 | [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
 | [ ] | Connexion à la base configurée et testée | | À faire | |

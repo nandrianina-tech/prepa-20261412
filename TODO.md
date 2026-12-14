@@ -47,8 +47,8 @@
 |---|---|---|---|---|
 | [x] | Dépôt Git créé et partagé avec l'enseignant | Ranto | fait | Bloquage sur le push et commit |
 | [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |Marino | fait | composer install  |
-| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | Ranto | À faire | pas bien compris le concepte de Flight |
-| [ ] | Connexion à la base configurée et testée | | A faire | |
+| [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
+| [ ] | Connexion à la base configurée et testée | | À faire | |
 | [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
 | [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
 
